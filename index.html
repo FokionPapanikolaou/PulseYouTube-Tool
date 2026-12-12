@@ -357,29 +357,33 @@
     <h1 lang="en" hidden>Your privacy, in plain language.</h1>
 
     <p class="updated">
-      <span lang="el">Τελευταία ενημέρωση: <strong>9 Ιουλίου 2026</strong></span>
-      <span lang="en" hidden>Last updated: <strong>July 9, 2026</strong></span>
+      <span lang="el">Τελευταία ενημέρωση: <strong>12 Δεκεμβρίου 2026</strong></span>
+      <span lang="en" hidden>Last updated: <strong>December 12, 2026</strong></span>
     </p>
 
-    <p class="lede" lang="el">Το PulseYouTube είναι ένα Chrome extension που προσθέτει εργαλεία στο YouTube — auto-skip διαφημίσεων, ad blocking, SponsorBlock, εμφάνιση dislikes, καλύτερη ποιότητα video, custom playback speed, screenshot, auto-advance Shorts και απόκρυψη Shorts.</p>
-    <p class="lede" lang="en" hidden>PulseYouTube is a Chrome extension that adds tools to YouTube — ad auto-skip, ad blocking, SponsorBlock, dislike counts, best video quality, custom playback speed, screenshots, Shorts auto-advance, and hiding Shorts.</p>
+    <p class="lede" lang="el">Το PulseYouTube είναι ένα extension για Chrome και Firefox που προσθέτει εργαλεία στο YouTube — SponsorBlock, εμφάνιση dislikes, καλύτερη ποιότητα video, custom playback speed, screenshot, loop, Picture-in-Picture, volume boost, sleep timer, audio mode, auto-advance Shorts και απόκρυψη Shorts.</p>
+    <p class="lede" lang="en" hidden>PulseYouTube is a Chrome and Firefox extension that adds tools to YouTube — SponsorBlock, dislike counts, best video quality, custom playback speed, screenshots, loop, picture-in-picture, volume boost, a sleep timer, audio mode, Shorts auto-advance, and hiding Shorts.</p>
+    <p lang="el"><strong>Δεν μπλοκάρει, δεν παρακάμπτει και δεν αλλοιώνει διαφημίσεις.</strong> Όταν παίζει διαφήμιση, οι λειτουργίες του extension που θα μπορούσαν να την επηρεάσουν (ταχύτητα, SponsorBlock, ποιότητα, volume boost, loop) παύουν προσωρινά και επανέρχονται μετά τη διαφήμιση.</p>
+    <p lang="en" hidden><strong>It does not block, skip, or alter ads.</strong> While an ad is playing, the extension features that could affect it (speed, SponsorBlock, quality, volume boost, loop) pause temporarily and resume after the ad.</p>
 
     <section id="collect">
       <h2><span class="section-num">01</span><br><span lang="el">Τι δεδομένα συλλέγουμε</span><span lang="en" hidden>What data we collect</span></h2>
-      <p lang="el">Καμία προσωπική πληροφορία δεν συλλέγεται, αποθηκεύεται ή μεταδίδεται σε δικούς μας servers — δεν διατηρούμε δικό μας backend.</p>
-      <p lang="en" hidden>No personal information is collected, stored, or transmitted to any server we operate — we don't run a backend.</p>
+      <p lang="el">Καμία προσωπική πληροφορία δεν συλλέγεται, αποθηκεύεται ή μεταδίδεται σε δικούς μας servers — δεν διατηρούμε δικό μας backend. Το μόνο που φεύγει από τον browser σου είναι το ID του βίντεο που βλέπεις, προς τις υπηρεσίες της ενότητας 03, και μόνο για τις λειτουργίες που έχεις ενεργές.</p>
+      <p lang="en" hidden>No personal information is collected, stored, or transmitted to any server we operate — we don't run a backend. The only thing that leaves your browser is the ID of the video you're watching, sent to the services in section 03, and only for the features you have enabled.</p>
     </section>
 
     <section id="local">
       <h2><span class="section-num">02</span><br><span lang="el">Ρυθμίσεις τοπικά</span><span lang="en" hidden>Local settings</span></h2>
-      <p lang="el">Οι επιλογές σου (ποια features είναι ενεργά) αποθηκεύονται τοπικά μέσω του <code>chrome.storage.sync</code> του browser σου — συγχρονίζεται μεταξύ των δικών σου συσκευών μέσω του Google λογαριασμού σου, όπως κάθε ρύθμιση extension. Δεν περνάει ποτέ από εμάς.</p>
-      <p lang="en" hidden>Your preferences (which features are enabled) are stored locally via your browser's <code>chrome.storage.sync</code> — synced across your own devices through your Google account, like any extension setting. It never passes through us.</p>
+      <p lang="el">Οι ρυθμίσεις σου (ποια features είναι ενεργά, επιλεγμένες κατηγορίες SponsorBlock, γλώσσα) αποθηκεύονται στο <code>storage.sync</code> του browser σου — συγχρονίζονται μεταξύ των δικών σου συσκευών μέσω του λογαριασμού του browser σου (Google στον Chrome, Mozilla στον Firefox), όπως κάθε ρύθμιση extension. Δεν περνάνε ποτέ από εμάς.</p>
+      <p lang="en" hidden>Your settings (which features are enabled, your selected SponsorBlock categories, language) are stored in your browser's <code>storage.sync</code> — synced across your own devices through your browser account (Google in Chrome, Mozilla in Firefox), like any extension setting. They never pass through us.</p>
+      <p lang="el">Εξαίρεση: ο sleep timer (<code>sleepTimerUntil</code>) αποθηκεύεται στο <code>storage.local</code>, δηλαδή μόνο σε αυτή τη συσκευή και αυτόν τον browser — δεν συγχρονίζεται και δεν παγώνει βίντεο σε άλλες συσκευές σου.</p>
+      <p lang="en" hidden>One exception: the sleep timer (<code>sleepTimerUntil</code>) is stored in <code>storage.local</code> — only on this device and this browser. It is not synced and won't pause videos on your other devices.</p>
     </section>
 
     <section id="services">
       <h2><span class="section-num">03</span><br><span lang="el">Τρίτα APIs που χρησιμοποιούνται</span><span lang="en" hidden>Third-party APIs we use</span></h2>
-      <p lang="el">Δύο λειτουργίες στέλνουν το video ID του βίντεο που βλέπεις σε δημόσια, ανεξάρτητα APIs — μόνο όταν είναι ενεργές:</p>
-      <p lang="en" hidden>Two features send the video ID of the video you're watching to public, independent APIs — only when enabled:</p>
+      <p lang="el">Δύο λειτουργίες στέλνουν το video ID του βίντεο που βλέπεις σε δημόσια, ανεξάρτητα APIs. Και οι δύο είναι <strong>ενεργές από προεπιλογή</strong>· μπορείς να τις κλείσεις ανά πάσα στιγμή από τους αντίστοιχους διακόπτες στο popup του extension (ή όλες μαζί από τον κεντρικό διακόπτη) — μόλις κλείσουν, κανένα τέτοιο request δεν φεύγει από τον browser σου:</p>
+      <p lang="en" hidden>Two features send the video ID of the video you're watching to public, independent APIs. Both are <strong>on by default</strong>; you can switch either off at any time from its toggle in the extension popup (or everything at once from the master switch) — once off, no such request leaves your browser:</p>
 
       <ul class="service-list">
         <li class="service">
@@ -387,30 +391,39 @@
           <span>
             <h3 lang="el">Εμφάνιση dislikes</h3>
             <h3 lang="en" hidden>Show dislikes</h3>
-            <p lang="el">Στέλνει το video ID στο <code>returnyoutubedislikeapi.com</code> για να λάβει τον αριθμό dislikes.</p>
-            <p lang="en" hidden>Sends the video ID to <code>returnyoutubedislikeapi.com</code> to fetch the dislike count.</p>
+            <p lang="el">Ενεργό από προεπιλογή. Στέλνει μόνο το video ID στο <code>returnyoutubedislikeapi.com</code> (μέσω του background script) για να λάβει τον αριθμό dislikes. Κλείνει από τον διακόπτη «Εμφάνιση dislikes» στο popup.</p>
+            <p lang="en" hidden>On by default. Sends only the video ID to <code>returnyoutubedislikeapi.com</code> (via the background script) to fetch the dislike count. Turn it off with the “Show dislikes” toggle in the popup.</p>
           </span>
         </li>
         <li class="service">
           <span class="mark" aria-hidden="true">💰</span>
           <span>
             <h3>SponsorBlock</h3>
-            <p lang="el">Στέλνει το video ID στο <code>sponsor.ajay.app</code> για να λάβει τα sponsor segments.</p>
-            <p lang="en" hidden>Sends the video ID to <code>sponsor.ajay.app</code> to fetch sponsor segments.</p>
+            <p lang="el">Ενεργό από προεπιλογή. Στέλνει το video ID και τις κατηγορίες που έχεις επιλέξει στο <code>sponsor.ajay.app</code> για να λάβει τα αντίστοιχα segments. Προεπιλεγμένες κατηγορίες είναι μόνο <code>sponsor</code> και <code>selfpromo</code>· η κατηγορία <code>interaction</code> (υπενθυμίσεις like/εγγραφής) παρακάμπτεται μόνο αν την ενεργοποιήσεις εσύ ρητά στο popup. Όταν παρακαμφθεί segment, εμφανίζεται ειδοποίηση με επιλογή αναίρεσης. Κλείνει από τον διακόπτη «SponsorBlock» στο popup.</p>
+            <p lang="en" hidden>On by default. Sends the video ID and the categories you have selected to <code>sponsor.ajay.app</code> to fetch the matching segments. The default categories are only <code>sponsor</code> and <code>selfpromo</code>; the <code>interaction</code> category (like/subscribe reminders) is skipped only if you explicitly enable it in the popup. When a segment is skipped, a toast with an undo option appears. Turn it off with the “SponsorBlock” toggle in the popup.</p>
+          </span>
+        </li>
+        <li class="service">
+          <span class="mark" aria-hidden="true">🖼️</span>
+          <span>
+            <h3 lang="el">Thumbnail &amp; φόντο audio mode</h3>
+            <h3 lang="en" hidden>Thumbnail &amp; audio-mode backdrop</h3>
+            <p lang="el">Όταν πατάς λήψη thumbnail, ή όταν είναι ενεργό το audio mode (φόντο με την εικόνα του βίντεο), ο browser φορτώνει την εικόνα από το <code>i.ytimg.com</code> (διακομιστής εικόνων του YouTube), με το video ID μέσα στο URL της εικόνας. Δεν στέλνεται τίποτε άλλο.</p>
+            <p lang="en" hidden>When you download a thumbnail, or while audio mode is on (backdrop showing the video's image), your browser loads the image from <code>i.ytimg.com</code> (YouTube's image server), with the video ID in the image URL. Nothing else is sent.</p>
           </span>
         </li>
       </ul>
 
       <div class="callout">
-        <p lang="el">Καμία από τις δύο υπηρεσίες δεν λαμβάνει στοιχεία ταυτότητάς σου (όνομα, email) πέρα από το φυσιολογικό network request — μόνο το video ID.</p>
-        <p lang="en" hidden>Neither service receives any identifying information from us (name, email) beyond the ordinary network request — only the video ID.</p>
+        <p lang="el">Καμία από αυτές τις υπηρεσίες δεν λαμβάνει στοιχεία ταυτότητάς σου (όνομα, email, ιστορικό παρακολούθησης) πέρα από το φυσιολογικό network request — μόνο το video ID (και, στο SponsorBlock, τις επιλεγμένες κατηγορίες). Τίποτα δεν στέλνεται στον δημιουργό του extension.</p>
+        <p lang="en" hidden>None of these services receives any identifying information from us (name, email, watch history) beyond the ordinary network request — only the video ID (and, for SponsorBlock, your selected categories). Nothing is sent to the extension's developer.</p>
       </div>
     </section>
 
     <section id="screenshot">
       <h2><span class="section-num">04</span><br><span lang="el">Λειτουργία screenshot</span><span lang="en" hidden>Screenshot feature</span></h2>
-      <p lang="el">Όταν πατάς το κουμπί screenshot, το extension τραβάει μια εικόνα του ορατού tab τοπικά και την περικόπτει στο video frame. Η εικόνα <strong>δεν στέλνεται πουθενά</strong> — κατεβαίνει απευθείας στον υπολογιστή σου.</p>
-      <p lang="en" hidden>When you click the screenshot button, the extension captures an image of the visible tab locally and crops it to the video frame. The image is <strong>never sent anywhere</strong> — it downloads directly to your computer.</p>
+      <p lang="el">Όταν πατάς το κουμπί screenshot, το extension ζωγραφίζει το τρέχον καρέ του στοιχείου <code>&lt;video&gt;</code> σε ένα canvas, τοπικά μέσα στη σελίδα — δεν τραβάει εικόνα της ορατής καρτέλας. Η εικόνα <strong>δεν στέλνεται πουθενά</strong> — κατεβαίνει απευθείας στον υπολογιστή σου.</p>
+      <p lang="en" hidden>When you click the screenshot button, the extension draws the current frame of the <code>&lt;video&gt;</code> element into a canvas, locally inside the page — it does not capture an image of the visible tab. The image is <strong>never sent anywhere</strong> — it downloads directly to your computer.</p>
     </section>
 
     <section id="no">
@@ -420,7 +433,11 @@
         <span lang="el">Tracking pixels</span><span lang="en" hidden>Tracking pixels</span>
         <span lang="el">Cookies</span><span lang="en" hidden>Cookies</span>
         <span lang="el">Παρακολούθηση χρήστη</span><span lang="en" hidden>User tracking</span>
+        <span lang="el">Δικό μας backend</span><span lang="en" hidden>Our own backend</span>
+        <span lang="el">Remote code</span><span lang="en" hidden>Remote code</span>
       </div>
+      <p lang="el">Στο popup υπάρχουν σύνδεσμοι δωρεάς προς PayPal και Revolut. Ανοίγουν <strong>μόνο αν τους πατήσεις εσύ</strong>· το extension δεν στέλνει κανένα δεδομένο σε αυτές τις υπηρεσίες. Αν τους ανοίξεις, ισχύουν οι πολιτικές απορρήτου της PayPal / Revolut αντίστοιχα.</p>
+      <p lang="en" hidden>The popup contains donation links to PayPal and Revolut. They open <strong>only if you click them</strong>; the extension sends no data to those services. If you open them, PayPal's / Revolut's own privacy policies apply.</p>
     </section>
 
     <hr class="rule">
@@ -432,8 +449,8 @@
     </section>
 
     <footer class="doc">
-      <p lang="el">PulseYouTube δεν σχετίζεται με το YouTube ή τη Google.</p>
-      <p lang="en" hidden>PulseYouTube is not affiliated with YouTube or Google.</p>
+      <p lang="el">PulseYouTube δεν σχετίζεται με το YouTube, τη Google ή τη Mozilla.</p>
+      <p lang="en" hidden>PulseYouTube is not affiliated with YouTube, Google, or Mozilla.</p>
     </footer>
   </main>
 </div>
